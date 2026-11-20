@@ -5,6 +5,10 @@
 
 <p align="center">PlayStation Remote Play client for <a href="https://github.com/XITRIX/CivHomebrew">CivHomebrew</a> on Nintendo Switch 2, built on <a href="https://github.com/streetpea/chiaki-ng">Chiaki-NG</a>.</p>
 
+> [!IMPORTANT]
+> **This repository is archived and no longer maintained.**  
+> Nintendo blocked Civ 7 v1.0.0 on newer firmwares, and kaiHEN is now available. Development has moved to [OunceChiaki](https://github.com/itsPLK/OunceChiaki), a native kaiHEN app.
+
 Video decoding, audio, GPU presentation, sockets and controller input call the
 game's native SDK directly through the primitives the loader provides, using
 adapters taken from Moonlight-CivSwitch. The Chiaki-NG core is the git submodule
